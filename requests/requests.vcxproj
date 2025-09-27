@@ -102,6 +102,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\Nathan\Documents\cep-lookup\requests\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -123,16 +124,16 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="database.cpp" />
-    <ClCompile Include="http_client.cpp" />
-    <ClCompile Include="json_parser.cpp" />
-    <ClCompile Include="main.cpp" />
+    <ClCompile Include="src\database.cpp" />
+    <ClCompile Include="src\http_client.cpp" />
+    <ClCompile Include="src\json_parser.cpp" />
+    <ClCompile Include="src\main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="dados_cep.h" />
-    <ClInclude Include="database.h" />
-    <ClInclude Include="http_client.h" />
-    <ClInclude Include="json_parser.h" />
+    <ClInclude Include="include\dados_cep.h" />
+    <ClInclude Include="include\database.h" />
+    <ClInclude Include="include\http_client.h" />
+    <ClInclude Include="include\json_parser.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
